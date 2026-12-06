@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#120f12">
+  <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex,max-snippet:0,max-image-preview:none">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self' https://api.github.com; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="description" content="只给维维看的一场生日放映。">
+  <title>维维，20 岁生日快乐</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23120f12'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23c7a15c' stroke-width='2'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23c9837a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/site.css?v=9284d5ffab">
+  <meta name="letter-audio" content="assets/e/a00b45250e14523a07eab79005557bf76cb4e146e392d59fed57c58bf9f5ed7a.bin?k=ed2b98fa818d6cac&v=9284d5ffab">
+</head>
+<body class="is-locked">
+  <a class="skip-link" href="#main">跳到内容</a>
+
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- ── Gate ───────────────────────────────────────────── -->
+  <section id="gate" class="gate" aria-labelledby="gateTitle">
+    <audio id="gateMusic" src="assets/gate/theme.mp3" loop preload="metadata" hidden></audio>
+    <div class="gate__glow gate__glow--a" aria-hidden="true"></div>
+    <div class="gate__glow gate__glow--b" aria-hidden="true"></div>
+    <div class="gate__dust" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+
+    <div class="ticket">
+      <div class="ticket__top">
+        <p class="eyebrow">PRIVATE SCREENING</p>
+        <p class="eyebrow eyebrow--dim">FOR WEIWEI ONLY</p>
+      </div>
+
+      <div class="ticket__body">
+        <p class="ticket__no">NO. 520 / 1314</p>
+        <h1 id="gateTitle">维维的<span>20 岁</span></h1>
+        <p class="ticket__sub">一场只放映给你的生日电影</p>
+
+        <form id="gateForm" class="gate-form" autocomplete="off" novalidate>
+          <label for="passphrase">请输入只有我们知道的暗号</label>
+          <div class="gate-form__row">
+            <input id="passphrase" name="passphrase" type="text" inputmode="text"
+                   autocomplete="off" autocapitalize="off" spellcheck="false"
+                   placeholder="……" aria-describedby="gateError">
+            <button type="submit" class="btn btn--gold" disabled>进场</button>
+          </div>
+          <p id="gateError" class="gate-form__error" role="alert"></p>
+        </form>
+      </div>
+
+      <div class="ticket__foot">
+        <span>ADMIT ONE</span>
+        <span class="ticket__perf" aria-hidden="true"></span>
+        <span>2027.01.25</span>
+      </div>
+    </div>
+
+    <p class="gate__footnote">ADMIT ONE · 2027.01.25</p>
+  </section>
+
+  <!-- ── Site ───────────────────────────────────────────── -->
+  <div id="site" hidden>
+  </div>
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <button class="lightbox__close" id="lbClose" type="button" aria-label="关闭">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" type="button" aria-label="上一张">‹</button>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" type="button" aria-label="下一张">›</button>
+    <div class="lightbox__stage">
+      <img id="lbImage" src="" alt="">
+    </div>
+    <div class="lightbox__meta">
+      <p class="lightbox__event" id="lbEvent" hidden></p>
+      <p class="lightbox__date" id="lbDate"></p>
+      <h3 class="lightbox__caption" id="lightboxCaption"></h3>
+      <p class="lightbox__location" id="lbLocation"></p>
+      <p class="lightbox__counter" id="lbCounter"></p>
+    </div>
+  </div>
+
+  <canvas id="confetti" class="confetti" hidden aria-hidden="true"></canvas>
+
+  <noscript>
+    <div class="noscript">这个页面需要 JavaScript 才能放映。请在浏览器设置里打开 JavaScript。</div>
+  </noscript>
+
+  <!-- defer: the seven files download in parallel instead of one round trip
+       each; they still run in order, before DOMContentLoaded. -->
+  <script defer src="js/vault.js?v=9284d5ffab"></script>
+  <script defer src="js/dates.js?v=9284d5ffab"></script>
+  <script defer src="js/music.js?v=9284d5ffab"></script>
+  <script defer src="js/gallery.js?v=9284d5ffab"></script>
+  <script defer src="js/stories.js?v=9284d5ffab"></script>
+  <script defer src="js/albums.js?v=9284d5ffab"></script>
+  <script defer src="js/app.js?v=9284d5ffab"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "v": 2,
+  "kdf": "PBKDF2-SHA256",
+  "iter": 600000,
+  "salt": "GnNY0PmNehmdjXyEALPyKg==",
+  "canary": "RVIw1Zb+oMm+FKwC3tRK2+a9i8C5l4e1zFh0Gg/fltQ/3xeP9CzXTNH1lw==",
+  "keyId": "ed2b98fa818d6cac",
+  "dataHash": "bf4aab5c1ea86e57",
+  "dataPlainHash": "1666ec3cbf757c95",
+  "dataGzip": true,
+  "shellHash": "c37588253b8632a8",
+  "mediaVersion": "9284d5ffab"
+}
